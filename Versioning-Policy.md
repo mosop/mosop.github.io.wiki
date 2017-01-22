@@ -1,4 +1,4 @@
-My (our) versioning policy is based on Semantic Versioning except for
+My (our) versioning policy is based on Semantic Versioning except:
 
 * If a major version is 0, the following rules are applied.
   * A change of minor version breaks API compatibility
